@@ -6,3 +6,6 @@
 __pycache__
 .vscode
 -root-Desktop-tes2_ws-.txt
+
+# Generated from urdf/*.urdf by xacro.sh at every CMake configure
+urdf/*.urdf.xacro
